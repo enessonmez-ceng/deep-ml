@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T23:26:37.760Z",
+  "generated_at": "2026-12-04T16:10:13.427Z",
   "items": {
     "problem:116": {
       "kind": "problem",
@@ -37,6 +37,19 @@
       "path": "math/0001-derivatives-and-gradients",
       "first_solved_at": "2026-12-03T23:26:42.485Z",
       "last_pushed_at": "2026-12-03T23:26:42.485Z"
+    },
+    "problem:214": {
+      "kind": "problem",
+      "id": "214",
+      "title": "Chain Rule for Composite Functions",
+      "difficulty": "medium",
+      "category": "Calculus",
+      "url": "https://www.deep-ml.com/problems/214",
+      "path": "problems/0214-chain-rule-for-composite-functions",
+      "first_solved_at": "2026-12-04T16:10:17.371Z",
+      "last_pushed_at": "2026-12-04T16:10:17.371Z",
+      "language": "python",
+      "lines": 44
     }
   }
 }
