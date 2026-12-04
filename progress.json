@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T19:05:25.200Z",
+  "generated_at": "2026-12-04T21:39:07.038Z",
   "items": {
     "problem:116": {
       "kind": "problem",
@@ -63,6 +63,17 @@
       "last_pushed_at": "2026-12-04T19:05:30.242Z",
       "language": "python",
       "lines": 33
+    },
+    "math:2": {
+      "kind": "math",
+      "id": "2",
+      "title": "Multivariate Calculus",
+      "difficulty": "medium",
+      "category": "Calculus for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/2",
+      "path": "math/0002-multivariate-calculus",
+      "first_solved_at": "2026-12-04T21:39:12.766Z",
+      "last_pushed_at": "2026-12-04T21:39:12.766Z"
     }
   }
 }
