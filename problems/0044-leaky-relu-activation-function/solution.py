@@ -11,4 +11,4 @@ def leaky_relu(z: torch.Tensor, alpha: float = 0.01) -> torch.Tensor:
     Returns:
         Output tensor after applying Leaky ReLU
     """
-    return torch.tensor(max(z.item(),(alpha*z).item()))
+    return torch.maximum(z, alpha*z)
