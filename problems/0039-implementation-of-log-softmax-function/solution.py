@@ -10,6 +10,6 @@ def log_softmax(scores: List[float]) -> torch.Tensor:
         torch.Tensor of log-softmax values
     """
     # Your code here
-    x = torch.tensor(scores)
+    x = torch.tensor(scores, dtype = torch.float32)
     x_max = torch.max(x)
-    return x - x_max - sum(torch.exp(x-x_max)).log()
+    return x - x_max - torch.sum(torch.exp(x-x_max)).log()
