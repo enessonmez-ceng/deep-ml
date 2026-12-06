@@ -13,4 +13,5 @@ def elu(x: float, alpha: float = 1.0) -> float:
         float: ELU activation value rounded to 4 decimal places
     """
     x_t = torch.tensor(x)
-    return torch.where(x_t > 0,x_t,alpha*(torch.exp(x_t)-1)).item()
+    res =  torch.where(x_t > 0,x_t,alpha*(torch.exp(x_t)-1))
+    return round(res.item(), 4)
